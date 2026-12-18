@@ -66,7 +66,8 @@
       "7_days": "Expires in 7 days",
       "30_days": "Expires in 30 days",
       "90_days": "Expires in 90 days",
-      "180_days": "Expires in 180 days"
+      "180_days": "Expires in 180 days",
+      "never": "Never expires"
     }
   }
 }
